@@ -1,0 +1,16 @@
+{
+  "name": "hendix-editor",
+  "version": "1.0.0",
+  "description": "Hendix 3D Engine Editor",
+  "main": "index.js",
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "editor",
+    "hendix",
+    "monaco"
+  ],
+  "author": "Senin Adın",
+  "license": "MIT"
+}
